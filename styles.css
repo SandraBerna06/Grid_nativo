@@ -274,23 +274,5 @@ body {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
-/* MAPA DE LA RUBRICA · Grid_nativo/styles.css
-====================================================================
-Tecnologias y calidad tecnica
-  · Grid nivel 1: 81-89.
-  · Grid nivel 2: 94-98 y las tres plantillas 101-102, 145-146,
-    219-220.
-  · CSS nesting: 43-48, 104-141, 148-215, 222-267.
-  · Grid overlay de DevTools: activalo sobre .bento-container y
-    despues sobre .col-left para ver el anidamiento.
-Funcionalidades y requisitos
-  · span-full: 68. rows-2: 69.
-  · Breakpoint unico: 84 y 86-87.
-Estetica, usabilidad y responsive
-  · Tarjeta base: 26-58.
-  · Hover de tarjeta: 43-48.
-  · Reduced motion: 273-275.
-Defensa y comprension
-  · Justificar mobile-first y minmax(0, 1fr).
-  · Aviso: CSS nesting y la sintaxis de rango necesitan navegador
+
     moderno (Chrome 112+ o Safari 16.5+). */
