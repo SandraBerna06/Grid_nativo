@@ -1,4 +1,4 @@
-@import "./variables.css";  /* [25% Tecnologias] Importa variables.css. Debe ser la primera regla del archivo. */
+@import "./variables.css";  /* [Tecnologias] Importa variables.css. Debe ser la primera regla del archivo. */
 
 /* ===== Reset ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -23,7 +23,7 @@ body {
 @keyframes spin { to { transform: rotate(1turn); } }
 
 /* ===== Tarjeta base ===== */
-.bento-card {  /* [25% Estetica] Tarjeta base: radio 22px, sombra y transicion. */
+.bento-card {  /* [Estetica] Tarjeta base: radio 22px, sombra y transicion. */
   background-color: var(--bg-card);
   border-radius: var(--radius-card);
   border: 1px solid var(--border-color);
@@ -40,7 +40,7 @@ body {
   transition: transform var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
 
   /* Animación sutil al pasar el ratón */
-  &:hover {  /* [25% Tecnologias] CSS nesting nativo: el & equivale a .bento-card. */
+  &:hover {  /* [Tecnologias] CSS nesting nativo: el & equivale a .bento-card. */
     transform: translateY(-5px) scale(1.01);
     box-shadow: var(--shadow-hover);
 
@@ -65,8 +65,8 @@ body {
 }
 
 /* Utilidades de tamaño de celda */
-.span-full { grid-column: 1 / -1; }  /* [25% Funcionalidades] Ocupa toda la fila. */
-.rows-2 { grid-row: span 2; }  /* [25% Funcionalidades] Ocupa dos filas. */
+.span-full { grid-column: 1 / -1; }  /* [Funcionalidades] Ocupa toda la fila. */
+.rows-2 { grid-row: span 2; }  /* [Funcionalidades] Ocupa dos filas. */
 
 /* Tarjetas con fondo propio: el texto secundario pasa a blanco translúcido */
 .card-xdr, .card-macos {
@@ -78,27 +78,27 @@ body {
 /* ===================================================
    GRID PRINCIPAL (NIVEL 1)
    =================================================== */
-.bento-container {  /* [25% Tecnologias] Grid principal: una columna por defecto (mobile-first). */
+.bento-container {  /* [Tecnologias] Grid principal: una columna por defecto (mobile-first). */
   display: grid;
   gap: var(--gap);
-  grid-template-columns: 1fr;                 /* < 700px: apiladas · [25% Responsive] Menos de 700 px: celdas apiladas. */
+  grid-template-columns: 1fr;                 /* < 700px: apiladas · [Responsive] Menos de 700 px: celdas apiladas. */
 
-  @media (min-width: 700px) {                 /* >= 700px: 3 columnas · [25% Responsive] 700 px o mas: tres columnas. */
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);  /* [25% Defensa] minmax(0, 1fr) evita que el contenido desborde la celda. */
+  @media (min-width: 700px) {                 /* >= 700px: 3 columnas · [Responsive] 700 px o mas: tres columnas. */
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);  /* [Defensa] minmax(0, 1fr) evita que el contenido desborde la celda. */
   }
 }
 
 /* ===================================================
    SUB-GRIDS (NIVEL 2)
    =================================================== */
-.sub-grid {  /* [25% Tecnologias] Sub-grid: un grid dentro de una celda del grid principal. */
+.sub-grid {  /* [Tecnologias] Sub-grid: un grid dentro de una celda del grid principal. */
   display: grid;
   gap: var(--gap);
   grid-auto-rows: minmax(110px, auto);
 }
 
 /* ---------- Columna izquierda (2 columnas) ---------- */
-.col-left {  /* [25% Tecnologias] Columna izquierda: 2 columnas. */
+.col-left {  /* [Tecnologias] Columna izquierda: 2 columnas. */
   grid-template-columns: repeat(2, minmax(0, 1fr));
 
   .pill {
@@ -142,7 +142,7 @@ body {
 }
 
 /* ---------- Columna central (6 columnas) ---------- */
-.col-center {  /* [25% Tecnologias] Columna central: 6 columnas para combinar anchos. */
+.col-center {  /* [Tecnologias] Columna central: 6 columnas para combinar anchos. */
   grid-template-columns: repeat(6, minmax(0, 1fr));
 
   .card-cpu, .card-graphics { grid-column: span 3; }
@@ -216,7 +216,7 @@ body {
 }
 
 /* ---------- Columna derecha (2 columnas) ---------- */
-.col-right {  /* [25% Tecnologias] Columna derecha: 2 columnas. */
+.col-right {  /* [Tecnologias] Columna derecha: 2 columnas. */
   grid-template-columns: repeat(2, minmax(0, 1fr));
 
   .card-arch {
@@ -270,27 +270,27 @@ body {
 .waves { width: clamp(36px, 6vw, 56px); height: auto; color: var(--accent-blue); }
 
 /* ===== Accesibilidad: respetar reducción de movimiento ===== */
-@media (prefers-reduced-motion: reduce) {  /* [25% Usabilidad] Respeta prefers-reduced-motion: sin transiciones ni animaciones. */
+@media (prefers-reduced-motion: reduce) {  /* [Usabilidad] Respeta prefers-reduced-motion: sin transiciones ni animaciones. */
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
 /* MAPA DE LA RUBRICA · Grid_nativo/styles.css
 ====================================================================
-25 % Tecnologias y calidad tecnica
+Tecnologias y calidad tecnica
   · Grid nivel 1: 81-89.
   · Grid nivel 2: 94-98 y las tres plantillas 101-102, 145-146,
     219-220.
   · CSS nesting: 43-48, 104-141, 148-215, 222-267.
   · Grid overlay de DevTools: activalo sobre .bento-container y
     despues sobre .col-left para ver el anidamiento.
-25 % Funcionalidades y requisitos
+Funcionalidades y requisitos
   · span-full: 68. rows-2: 69.
   · Breakpoint unico: 84 y 86-87.
-25 % Estetica, usabilidad y responsive
+Estetica, usabilidad y responsive
   · Tarjeta base: 26-58.
   · Hover de tarjeta: 43-48.
   · Reduced motion: 273-275.
-15 % Defensa y comprension
+Defensa y comprension
   · Justificar mobile-first y minmax(0, 1fr).
   · Aviso: CSS nesting y la sintaxis de rango necesitan navegador
     moderno (Chrome 112+ o Safari 16.5+). */

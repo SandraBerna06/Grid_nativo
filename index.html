@@ -2,31 +2,31 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- [25% Responsive] Viewport movil: base de una columna. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- [Responsive] Viewport movil: base de una columna. -->
   <title>MacBook Pro · Bento Grid</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">  <!-- [25% Estetica] Tipografia Inter desde Google Fonts. -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">  <!-- [Estetica] Tipografia Inter desde Google Fonts. -->
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
 
   <!-- Iconos reutilizables -->
-  <svg width="0" height="0" hidden aria-hidden="true">  <!-- [25% Tecnologias] SVG sprite con symbol: se reutiliza con use. -->
+  <svg width="0" height="0" hidden aria-hidden="true">  <!-- [Tecnologias] SVG sprite con symbol: se reutiliza con use. -->
     <symbol id="waves" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
       <path d="M16 17a10 10 0 0 0 0 14M9 11a18 18 0 0 0 0 26M32 17a10 10 0 0 1 0 14M39 11a18 18 0 0 1 0 26"/>
     </symbol>
   </svg>
 
-  <main class="bento-wrapper">  <!-- [25% Tecnologias] main: unico contenido principal. -->
-    <h1 class="sr-only">MacBook Pro: características principales</h1>  <!-- [25% Usabilidad] h1 solo para lectores de pantalla: jerarquia sin romper el diseno. -->
+  <main class="bento-wrapper">  <!-- [Tecnologias] main: unico contenido principal. -->
+    <h1 class="sr-only">MacBook Pro: características principales</h1>  <!-- [Usabilidad] h1 solo para lectores de pantalla: jerarquia sin romper el diseno. -->
 
     <!-- GRID NIVEL 1 -->
-    <div class="bento-container">  <!-- [25% Tecnologias] GRID NIVEL 1: 3 columnas desde 700px (styles.css:81-89). -->
+    <div class="bento-container">  <!-- [Tecnologias] GRID NIVEL 1: 3 columnas desde 700px (styles.css:81-89). -->
 
       <!-- COLUMNA IZQUIERDA -->
-      <section class="sub-grid col-left" aria-label="Batería y pantalla">  <!-- [25% Tecnologias] GRID NIVEL 2: subgrid izquierdo de 2 columnas (styles.css:101-102). -->
-        <article class="bento-card card-battery span-full">  <!-- [25% Funcionalidades] span-full = grid-column 1 / -1 (styles.css:68). -->
+      <section class="sub-grid col-left" aria-label="Batería y pantalla">  <!-- [Tecnologias] GRID NIVEL 2: subgrid izquierdo de 2 columnas (styles.css:101-102). -->
+        <article class="bento-card card-battery span-full">  <!-- [Funcionalidades] span-full = grid-column 1 / -1 (styles.css:68). -->
           <h2>Hasta <span class="pill">21 horas</span> de batería</h2>
         </article>
 
@@ -40,7 +40,7 @@
           <p class="stat-label">más rápido en ML</p>
         </article>
 
-        <article class="bento-card card-xdr span-full rows-2">  <!-- [25% Funcionalidades] rows-2 = grid-row span 2 (styles.css:69). -->
+        <article class="bento-card card-xdr span-full rows-2">  <!-- [Funcionalidades] rows-2 = grid-row span 2 (styles.css:69). -->
           <small>Pantalla Liquid Retina XDR</small>
           <p class="xdr-title">XDR</p>
         </article>
@@ -53,7 +53,7 @@
       </section>
 
       <!-- COLUMNA CENTRAL -->
-      <section class="sub-grid col-center" aria-label="Rendimiento y diseño">  <!-- [25% Tecnologias] Subgrid central de 6 columnas (styles.css:145-146). -->
+      <section class="sub-grid col-center" aria-label="Rendimiento y diseño">  <!-- [Tecnologias] Subgrid central de 6 columnas (styles.css:145-146). -->
         <article class="bento-card card-cpu">
           <p class="stat-number">3.7x</p>
           <p class="stat-label">CPU más rápida</p>
@@ -70,7 +70,7 @@
           <p class="stat-label">gráficos más rápidos</p>
         </article>
 
-        <article class="bento-card card-hero span-full rows-2">  <!-- [25% Estetica] Ilustracion SVG del MacBook: escala sin pixelar. -->
+        <article class="bento-card card-hero span-full rows-2">  <!-- [Estetica] Ilustracion SVG del MacBook: escala sin pixelar. -->
           <svg class="laptop" viewBox="0 0 400 240" role="img" aria-label="Ilustración de un MacBook Pro">
             <defs>
               <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
@@ -108,7 +108,7 @@
       </section>
 
       <!-- COLUMNA DERECHA -->
-      <section class="sub-grid col-right" aria-label="Arquitectura y conectividad">  <!-- [25% Tecnologias] Subgrid derecho de 2 columnas (styles.css:219-220). -->
+      <section class="sub-grid col-right" aria-label="Arquitectura y conectividad">  <!-- [Tecnologias] Subgrid derecho de 2 columnas (styles.css:219-220). -->
         <article class="bento-card card-arch span-full">
           <h2>Arquitectura <span>térmica</span> avanzada</h2>
         </article>
@@ -123,7 +123,7 @@
           <p class="stat-label">memoria</p>
         </article>
 
-        <article class="bento-card card-promotion rows-2">  <!-- [25% Estetica] Animacion del anillo ProMotion; se desactiva con reduced motion. -->
+        <article class="bento-card card-promotion rows-2">  <!-- [Estetica] Animacion del anillo ProMotion; se desactiva con reduced motion. -->
           <div class="ring icon" aria-hidden="true"></div>
           <h2>ProMotion</h2>
         </article>
@@ -173,24 +173,24 @@
 
 <!-- MAPA DE LA RUBRICA · Grid_nativo/index.html
 ====================================================================
-25 % Tecnologias y calidad tecnica
+Tecnologias y calidad tecnica
   · Grid nivel 1: 25 (bento-container).
   · Grid nivel 2: 28, 56 y 111 (tres sub-grid).
   · HTML semantico: main 21, section y article en cada columna.
   · SVG reutilizable: 15-19.
-25 % Funcionalidades y requisitos
+Funcionalidades y requisitos
   · Celdas de fila completa: 29, 43, 48, 73, 101, 112, 141, 145, 162.
   · Celdas de dos filas: 43, 73 y 126.
   · Distribucion de columnas: 28, 56 y 111.
   · Breakpoint de 700 px: styles.css:84-88.
   · Modo claro/oscuro: variables.css:43-60.
-25 % Estetica, usabilidad y responsive
+Estetica, usabilidad y responsive
   · Tarjetas y sombras: styles.css:26-58.
   · Tipografia fluida con clamp: styles.css:31, 50, 55, 61, 117.
   · Animaciones y reduced motion: styles.css:43-48 y 273-275.
-10 % GitHub y documentacion
+GitHub y documentacion
   · README.md + variables.css separado + Pages.
-15 % Defensa y comprension
+Defensa y comprension
   · Explicar los dos niveles, minmax(0, 1fr) y por que el modo oscuro
     usa prefers-color-scheme en lugar de un boton.
 ====================================================================
