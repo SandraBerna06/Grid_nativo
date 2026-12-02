@@ -59,19 +59,4 @@
   }
 }
 
-/* MAPA DE LA RUBRICA · Grid_nativo/variables.css
-====================================================================
-Tecnologias y calidad tecnica
-  · Archivo aparte importado desde styles.css:1.
-  · Tokens de tipografia, forma y movimiento: 6-11.
-Funcionalidades y requisitos
-  · Modo claro por defecto: 14-24.
-  · Modo oscuro con prefers-color-scheme: 43-60.
-  · color-scheme: 3.
-Estetica, usabilidad y responsive
-  · Misma paleta y mismos radios en ambos temas.
-Defensa y comprension
-  · Ensena que no hay clases nuevas para el modo oscuro: solo
-    cambian los valores de las variables.
-  · Demo: DevTools > Rendering > Emulate CSS media feature
-    prefers-color-scheme > dark. */
+
